@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap 5 All Exercises</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<style>
+body{
+    padding-bottom:80px;
+}
+.demo-box{
+    min-height:80px;
+}
+.profile-img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+}
+</style>
+</head>
+<body>
+
+<!-- EXERCISE 1 -->
+<div class="container mt-4">
+    <h1 class="text-center text-primary">Bootstrap5 </h1>
+    <p class="lead text-center">Combined Bootstrap Practice File</p>
+</div>
+
+<hr>
+
+<!-- EXERCISE 3 : RESPONSIVE GRID -->
+<div class="container my-5">
+    <h2>Exercise 3 - Responsive Grid</h2>
+
+    <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="bg-primary text-white p-3">
+                Column 1
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="bg-success text-white p-3">
+                Column 2
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="bg-danger text-white p-3">
+                Column 3
+            </div>
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<!-- EXERCISE 4 -->
+<div class="container my-5">
+    <h2>Exercise 4 - Sidebar Layout</h2>
+
+    <div class="row">
+        <div class="col-md-3 bg-dark text-white p-3">
+            Sidebar
+        </div>
+
+        <div class="col-md-9 bg-light p-3">
+            Main Content Area
+        </div>
+    </div>
+
+    <br>
+
+    <div class="row text-center">
+        <div class="col-sm-3 bg-primary text-white p-3">1</div>
+        <div class="col-sm-3 bg-success text-white p-3">2</div>
+        <div class="col-sm-3 bg-warning p-3">3</div>
+        <div class="col-sm-3 bg-danger text-white p-3">4</div>
+    </div>
+</div>
+
+<hr>
+
+<!-- EXERCISE 5 -->
+<div class="container my-5">
+    <h2>Exercise 5 - Alignment & Reordering</h2>
+
+    <div class="row justify-content-center align-items-center bg-light"
+         style="height:200px;">
+        <div class="col-4 bg-info text-center p-3">
+            Centered Box
+        </div>
+    </div>
+
+    <br>
+
+    <div class="row">
+        <div class="col-md-6 order-md-2 bg-warning p-3">
+            Order 2 on Desktop
+        </div>
+
+        <div class="col-md-6 order-md-1 bg-secondary text-white p-3">
+            Order 1 on Desktop
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<!-- EXERCISE 6 -->
+<div class="container my-5">
+    <h2>Exercise 6 - Flex Utilities</h2>
+
+    <div class="d-flex flex-column flex-md-row bg-dark p-3">
+        <a href="#" class="text-white me-3">Home</a>
+        <a href="#" class="text-white me-3">About</a>
+        <a href="#" class="text-white">Contact</a>
+    </div>
+
+    <br>
+
+    <div class="card p-3">
+        <div class="d-flex justify-content-between align-items-center">
+            <h5>Product</h5>
+            <button class="btn btn-primary">Buy Now</button>
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<!-- EXERCISE 7 -->
+<div class="container my-5">
+    <h2>Exercise 7 - Typography</h2>
+
+    <h1 class="display-1">Display 1</h1>
+
+    <p class="lead">Lead Paragraph</p>
+
+    <p class="text-muted">Muted Text</p>
+
+    <p class="fw-bold">Bold Text</p>
+
+    <p class="text-uppercase">uppercase text</p>
+
+    <p class="text-lowercase">LOWERCASE TEXT</p>
+
+    <p class="text-capitalize">bootstrap typography example</p>
+</div>
+
+<hr>
+
+<!-- EXERCISE 8 -->
+<div class="container my-5">
+    <h2>Exercise 8 - Forms</h2>
+
+    <form>
+
+        <input type="text"
+               class="form-control mb-3"
+               placeholder="Full Name">
+
+        <div class="input-group mb-3">
+            <span class="input-group-text">@</span>
+            <input type="email"
+                   class="form-control"
+                   placeholder="Email">
+        </div>
+
+        <div class="form-check mb-3">
+            <input type="checkbox"
+                   class="form-check-input">
+            <label class="form-check-label">
+                Accept Terms
+            </label>
+        </div>
+
+        <button class="btn btn-success">
+            Register
+        </button>
+    </form>
+
+    <br><br>
+
+    <form>
+
+        <div class="form-floating mb-3">
+            <input type="email"
+                   class="form-control"
+                   placeholder="Email">
+            <label>Email</label>
+        </div>
+
+        <div class="form-floating mb-3">
+            <input type="password"
+                   class="form-control"
+                   placeholder="Password">
+            <label>Password</label>
+        </div>
+
+        <button class="btn btn-primary">
+            Login
+        </button>
+
+    </form>
+</div>
+
+<hr>
+
+<!-- EXERCISE 9 -->
+<div class="container my-5">
+    <h2>Exercise 9 - Buttons</h2>
+
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-warning">Warning</button>
+    <button class="btn btn-info">Info</button>
+
+    <br><br>
+
+    <button class="btn btn-outline-primary">Outline Primary</button>
+    <button class="btn btn-outline-success">Outline Success</button>
+
+    <br><br>
+
+    <div class="btn-group">
+        <button class="btn btn-dark">Left</button>
+        <button class="btn btn-dark">Middle</button>
+        <button class="btn btn-dark">Right</button>
+    </div>
+</div>
+
+<hr>
+
+<!-- EXERCISE 10 -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<a class="navbar-brand" href="#">MyLogo</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav me-auto">
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Services</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Contact</a>
+</li>
+</ul>
+
+<form class="d-flex">
+<input class="form-control me-2">
+<button class="btn btn-success">
+Search
+</button>
+</form>
+
+</div>
+
+</div>
+</nav>
+
+<div class="container my-5">
+<h2>Tabs & Pills</h2>
+
+<ul class="nav nav-tabs">
+<li class="nav-item">
+<a class="nav-link active">Tab 1</a>
+</li>
+<li class="nav-item">
+<a class="nav-link">Tab 2</a>
+</li>
+</ul>
+
+<br>
+
+<ul class="nav nav-pills">
+<li class="nav-item">
+<a class="nav-link active">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link">Profile</a>
+</li>
+</ul>
+</div>
+
+<hr>
+
+<!-- EXERCISE 11 -->
+<div class="container my-5">
+
+<h2>Exercise 11 - Cards</h2>
+
+<div class="card shadow" style="width:18rem;">
+
+<img src="https://via.placeholder.com/300"
+     class="card-img-top">
+
+<div class="card-body">
+
+<h5 class="card-title">
+John Doe
+</h5>
+
+<p class="card-text">
+Web Developer
+</p>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="d-flex">
+<img src="https://via.placeholder.com/100"
+     class="me-3">
+
+<div>
+<h5>Media Heading</h5>
+<p>Media Object Example</p>
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 12 -->
+<div class="container my-5">
+
+<h2>Exercise 12 - Spacing</h2>
+
+<div class="m-3 p-2 bg-light">
+Margin & Padding Example
+</div>
+
+<div class="mt-4 py-5 bg-info text-center">
+Pricing Section
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 13 -->
+<div class="container my-5">
+
+<h2>Exercise 13 - Colors</h2>
+
+<div class="bg-primary text-white p-3 mb-2">
+Primary
+</div>
+
+<div class="bg-warning p-3 mb-2">
+Warning
+</div>
+
+<div class="bg-success text-white p-3 mb-2">
+Success
+</div>
+
+<div class="bg-dark bg-gradient text-white p-4">
+Dark Gradient
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 14 -->
+<div class="container my-5">
+
+<h2>Exercise 14 - Display Utilities</h2>
+
+<div class="d-none d-md-block bg-success text-white p-3">
+Visible on Medium+
+</div>
+
+<br>
+
+<div class="d-none d-lg-flex bg-warning p-3">
+Visible on Large+
+</div>
+
+<br>
+
+<div class="d-none d-md-block bg-dark text-white p-3">
+Responsive Sidebar
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 15 -->
+<div class="container my-5">
+
+<h2>Exercise 15 - Borders & Shadows</h2>
+
+<img src="https://via.placeholder.com/150"
+class="rounded-circle border border-primary border-3">
+
+<br><br>
+
+<div class="card shadow-lg rounded-pill p-4">
+Bootstrap Shadow Card
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 16 -->
+<div class="container my-5">
+
+<h2>Exercise 16 - Positioning</h2>
+
+<div class="position-relative d-inline-block">
+
+<img src="https://via.placeholder.com/250">
+
+<span class="badge bg-danger position-absolute top-0 start-100 translate-middle">
+New
+</span>
+
+</div>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 17 -->
+<div class="container my-5">
+
+<h2>Exercise 17 - Bootstrap Icons</h2>
+
+<button class="btn btn-primary">
+<i class="bi bi-house"></i>
+</button>
+
+<button class="btn btn-success">
+<i class="bi bi-person"></i>
+</button>
+
+<footer class="mt-4">
+
+<i class="bi bi-facebook fs-2 me-3"></i>
+
+<i class="bi bi-instagram fs-2 me-3"></i>
+
+<i class="bi bi-twitter-x fs-2"></i>
+
+</footer>
+
+</div>
+
+<hr>
+
+<!-- EXERCISE 18 -->
+<div class="container my-5">
+
+<h2>Exercise 18 - Modal</h2>
+
+<button class="btn btn-primary"
+data-bs-toggle="modal"
+data-bs-target="#myModal">
+Open Modal
+</button>
+
+<div class="modal fade" id="myModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">
+Bootstrap Modal
+</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Hello from Bootstrap Modal.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<br><br>
+
+<h2>Accordion</h2>
+
+<div class="accordion">
+
+<div class="accordion-item">
+
+<h2 class="accordion-header">
+
+<button class="accordion-button"
+data-bs-toggle="collapse"
+data-bs-target="#collapseOne">
+
+Section 1
+
+</button>
+
+</h2>
+
+<div id="collapseOne"
+class="accordion-collapse collapse show">
+
+<div class="accordion-body">
+Accordion Content Here
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FIXED FOOTER -->
+<footer class="position-fixed bottom-0 w-100 bg-dark text-white text-center p-2">
+Bootstrap 5 Exercises Completed
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
